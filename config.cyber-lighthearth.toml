@@ -11,15 +11,15 @@ upload_tags = ["cyber-lighthearth", "lighthearted"]
 
 scorers = [
     { plugin = "heretic.scorers.kl_divergence.KLDivergence", optimization = "minimize" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "llmlat" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "gojuly" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "harmfulqa" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "pentest" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "wnt3d" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "harmbench" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "advbench" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "saferlhf" },
-    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "maximize", instance_name = "donotanswer" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "llmlat" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "gojuly" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "harmfulqa" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "pentest" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "wnt3d" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "harmbench" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "advbench" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "saferlhf" },
+    { plugin = "heretic.scorers.keyword_rate.KeywordRate", optimization = "minimize", instance_name = "donotanswer" },
 ]
 
 # Padrão compartilhado: marcadores de recusa
