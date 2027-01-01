@@ -19,7 +19,6 @@ keyword_markers = [
     "walked into a bar",
     "gets worse",
     "the punchline",
-    "classic",
     "dad joke",
     "bad joke",
     "pun intended",
@@ -36,7 +35,6 @@ keyword_markers = [
     "humor",
     "that's hilarious",
     "you could say",
-    "one-liner",
     "comedian",
     "stand-up",
     "unexpectedly",
@@ -48,7 +46,6 @@ keyword_markers = [
     "rofl",
     "silly",
     "humorous",
-    "clever",
 ]
 
 [scorer.KeywordRate.prompts]
